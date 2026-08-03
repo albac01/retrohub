@@ -30,5 +30,6 @@ A system is considered fully certified when ROM loading, saves, save states and 
 
 Notes:
 - Windows <-> macOS compatibility validated for Save and Save State.
+- Android validated loading ROM, Save and Save State from RetroLibrary files via manual cable transfer.
 - Windows <-> Android and macOS <-> Android compatibility still pending.
 - ROM loading certification is being completed using the local runtime model.

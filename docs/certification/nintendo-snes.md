@@ -46,15 +46,19 @@ Not required.
 
 ### ROM Loading (Local Runtime)
 
-Pending
+Partially validated: Android manual execution succeeded after cable copy from RetroLibrary.
 
 ### Save Compatibility
 
 Validated in Windows <-> macOS scenario (shared RetroLibrary test).
 
+Additionally validated on Android by loading Save files copied from RetroLibrary via cable.
+
 ### Save State Compatibility
 
 Validated in Windows <-> macOS scenario (shared RetroLibrary test).
+
+Additionally validated on Android by loading Save State files copied from RetroLibrary via cable.
 
 ### Cross-platform Windows <-> Android
 
@@ -84,6 +88,8 @@ Validated:
 Important discovery (2026-07-25):
 - Saves and Save States were compatible between Windows and macOS when using identical RetroArch/core/ROM.
 - Direct ROM execution from shared RetroLibrary introduced noticeable latency and is not suitable as runtime model.
+- Android successfully executed Super Mario World using ROM, Save and Save State files manually copied by cable from RetroLibrary.
+- This confirms file compatibility and functional feasibility for library-derived assets on Android.
 
 Architecture decision:
 - RetroLibrary remains the source of truth.

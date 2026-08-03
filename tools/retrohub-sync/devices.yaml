@@ -1,0 +1,48 @@
+# RetroHub Sync
+# Registered devices
+
+devices:
+
+  albac-server:
+    protocol: local
+
+    paths:
+      saves: /srv/retrohub/library/Saves
+      states: /srv/retrohub/library/States
+
+  albac-pc:
+    protocol: smb
+
+    host: albac-pc
+    share: RetroArch
+
+    paths:
+      saves: saves
+      states: states
+
+  albac-mac:
+    protocol: smb
+
+    host: albac-mac
+    share: RetroArch
+
+    paths:
+      saves: saves
+      states: states
+
+  rk3326:
+    protocol: smb
+
+    host: rk3326
+    share: config
+
+    paths:
+      saves: retroarch/saves
+      states: retroarch/states
+
+  albac-cel:
+    protocol: adb
+
+    paths:
+      saves: /storage/emulated/0/RetroArch/saves
+      states: /storage/emulated/0/RetroArch/states
