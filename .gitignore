@@ -62,3 +62,10 @@ Desktop.ini
 # ==========================
 
 *.orig
+
+# ==========================
+# Secrets
+# ==========================
+
+tools/retrohub-sync/devices.yaml
+poc/.env

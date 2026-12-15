@@ -1,0 +1,55 @@
+# RetroHub Sync — Device Registry Example
+#
+# Copy this file to devices.yaml and fill in your values.
+# Never commit devices.yaml — it is excluded from the repository.
+#
+# NOTE: Credentials (username/password) were part of the initial PoC configuration
+# and are intentionally absent here. The PoC phase is complete — the concept was
+# proven. In the next implementation phase, device registration and credentials
+# will be managed through a REST API (FastAPI + SQLAlchemy), with Pydantic schema
+# validation testable via Postman before the React frontend exists.
+# See README for the full implementation plan.
+
+devices:
+
+  my-server:
+    protocol: local
+    paths:
+      saves: /srv/retrohub/library/Saves
+      states: /srv/retrohub/library/States
+
+  my-pc:
+    protocol: smb
+    host: my-pc
+    share: retroarch
+    saves_share: NA
+    states_share: NA
+    paths:
+      saves: saves
+      states: states
+
+  my-mac:
+    protocol: smb
+    host: my-mac
+    share: RetroArch
+    saves_share: NA
+    states_share: NA
+    paths:
+      saves: saves
+      states: states
+
+  my-handheld:
+    protocol: smb
+    host: my-handheld
+    share: config
+    saves_share: NA
+    states_share: games-roms
+    paths:
+      saves: retroarch/saves
+      states: savestates
+
+  my-phone:
+    protocol: adb
+    paths:
+      saves: /storage/emulated/0/RetroArch/saves
+      states: /storage/emulated/0/RetroArch/states
